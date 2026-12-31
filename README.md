@@ -2,7 +2,7 @@
 
 Window previews in the Dock and an Option-Tab window switcher for macOS. Free.
 
-**[Download PocketDock](https://github.com/erenkrnz/pocketdock/releases/latest/download/PocketDock-1.0.dmg)**: macOS 14 or later, Apple silicon and Intel.
+**[Download PocketDock](https://github.com/erenkrnz/pocketdock/releases/latest/download/PocketDock.dmg)**: macOS 14 or later, Apple silicon and Intel.
 
 ## Features
 
@@ -11,7 +11,7 @@ Window previews in the Dock and an Option-Tab window switcher for macOS. Free.
 - Close, minimize or quit from the preview
 - Adjust the look, button size and filters in Settings
 
-The app's interface is currently in Turkish.
+Available in 19 languages; English by default, change it in Settings → General.
 
 ## Install
 
